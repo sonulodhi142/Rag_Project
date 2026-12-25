@@ -1,0 +1,21 @@
+{
+  "name": "rag_project",
+  "version": "1.0.0",
+  "description": "First project of GenAI",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonulodhi142/Rag_Project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sonulodhi142/Rag_Project/issues"
+  },
+  "homepage": "https://github.com/sonulodhi142/Rag_Project#readme"
+}
